@@ -5,23 +5,23 @@ class Runpiper < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.4/runpiper_0.0.4_darwin_arm64.tar.gz"
-      sha256 "432d4f5b8bc5e26064c500077641955116d4b86fb77d64c283a046a02245aa07"
+      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.5/runpiper_0.0.5_darwin_arm64.tar.gz"
+      sha256 "614158dfb1add0f113b40adb41497c7ec8b0d3173ecee26b1b17ec9bed21e432"
     end
     on_intel do
-      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.4/runpiper_0.0.4_darwin_amd64.tar.gz"
-      sha256 "e9f8d0557cbb19af6fed7f465b044a42e940ba2e459fb97fa91c116e3a159d09"
+      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.5/runpiper_0.0.5_darwin_amd64.tar.gz"
+      sha256 "374d86b6a01606c30c0ee98c01822aebde96187ade48bf7acbc66a5bd97c3f5c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.4/runpiper_0.0.4_linux_arm64.tar.gz"
-      sha256 "8580aca6eeb34a52b44f5055bb229c3c3318d1d818aea4a5b5ad64c585d698ec"
+      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.5/runpiper_0.0.5_linux_arm64.tar.gz"
+      sha256 "9762de4954758628332980f7b6f48bfe972a4ac51b8688618a3d3dd59a4e6283"
     end
     on_intel do
-      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.4/runpiper_0.0.4_linux_amd64.tar.gz"
-      sha256 "6cd3f35ad2e100a757ac13021fde8a6a48c881da3c6491b3c6d89efd13a18f2a"
+      url "https://github.com/WeakNonsense/runpiper/releases/download/v0.0.5/runpiper_0.0.5_linux_amd64.tar.gz"
+      sha256 "932b74b9bbdb07587deb82d8b9308baceb9982ec91e7c4503036012506f8316a"
     end
   end
 
